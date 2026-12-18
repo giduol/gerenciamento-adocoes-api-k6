@@ -5,6 +5,7 @@ import jakarta.validation.constraints.NotBlank;
 
 public record AnimalForm(@NotBlank(message = "Campo obrigatório")
                          String name,
+                         @NotBlank(message = "Campo obrigatório")
                          String species,
                          LocalDate birthDate,
                          String breed,
